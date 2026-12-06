@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://img.shields.io/badge/∞-Infinity-00E5FF?style=for-the-badge&labelColor=0B0F1A" alt="Infinity">
+  <img src="banner.png" alt="Infinity" width="100%">
 </p>
 
 <h3 align="center">Bringing online play to the games we love most.</h3>
