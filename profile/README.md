@@ -5,7 +5,7 @@
 <h3 align="center">Bringing online play to the games we love most.</h3>
 
 <p align="center">
-Open-source multiplayer mods, built by players for players: race your friends, team up on a co-op run,<br>
+Open-source multiplayer mods, built by players for players: race your friends, team up on a co-op run, settle it in a split-screen classic,<br>
 and find people to play with any time of day.
 </p>
 
@@ -20,6 +20,7 @@ and find people to play with any time of day.
 | 🏎️ | **[MKWMP](https://github.com/InfinityMP/mkwmp)** | Online races and battles for MKW, with matchmaking, lobbies and friends |
 | 🎮 | **[MKWMP-PS5](https://github.com/InfinityMP/mkwmp-ps5)** | MKWMP online play on the PS5 |
 | 🪐 | **[MetroidCoop](https://github.com/InfinityMP/metroid-coop)** | Online co-op multiplayer for Metroid |
+| 🕶️ | **[GoldeneyeMP](https://github.com/InfinityMP/GoldeneyeMP)** | A native PC port of GE with online multiplayer, from the decompilation |
 | 🏁 | **[ForzaMP](https://github.com/InfinityMP/InfinityHorizon)** | Community online services for Forza games |
 
 ## 💬 Join the community
