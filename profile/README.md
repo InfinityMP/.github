@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.png" alt="Infinity" width="100%">
+  <img src="https://raw.githubusercontent.com/InfinityMP/.github/main/profile/banner.png" alt="Infinity" width="100%">
 </p>
 
 <h3 align="center">Bringing online play to the games we love most.</h3>
