@@ -19,6 +19,7 @@ and find people to play with any time of day.
 |---|---|---|
 | 🏎️ | **[MKWMP](https://github.com/InfinityMP/mkwmp)** | Online races and battles for MKW, with matchmaking, lobbies and friends |
 | 🎮 | **[MKWMP-PS5](https://github.com/InfinityMP/mkwmp-ps5)** | MKWMP online play on the PS5 |
+| 🦊 | **[StarFoxMP](https://github.com/InfinityMP/StarFoxMP)** | Online battles for Star Fox on PC, with matchmaking, parties and friends |
 | 🪐 | **[MetroidCoop](https://github.com/InfinityMP/metroid-coop)** | Online co-op multiplayer for Metroid |
 | 🕶️ | **[GoldeneyeMP](https://github.com/InfinityMP/GoldeneyeMP)** | A native PC port of GE with online multiplayer, from the decompilation |
 | 🏁 | **[ForzaMP](https://github.com/InfinityMP/InfinityHorizon)** | Community online services for Forza games |
